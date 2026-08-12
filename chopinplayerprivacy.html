@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chopin Player - Gizlilik Politikasi</title>
+    <meta
+      name="description"
+      content="Chopin Player resmi gizlilik politikasi ve iletisim bilgileri."
+    />
+    <style>
+      :root {
+        --bg: #f3f5f8;
+        --bg-soft: #e8edf3;
+        --card: #ffffff;
+        --card-2: #f9fbfd;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --line: #d7dde6;
+        --primary: #1f4b7a;
+        --primary-soft: #e8f0f8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, #f8fafc 0%, var(--bg) 100%);
+        color: var(--text);
+        font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 28px 16px 52px;
+      }
+
+      .hero {
+        border: 1px solid var(--line);
+        background: linear-gradient(145deg, #ffffff 0%, #f6f9fc 100%);
+        border-radius: 14px;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 16px;
+        align-items: center;
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      }
+
+      .logo-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+        object-fit: cover;
+      }
+
+      .logo-text {
+        width: min(320px, 100%);
+        height: auto;
+        display: block;
+      }
+
+      .fallback-title {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.1px;
+      }
+
+      .chips {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .chip {
+        font-size: 12px;
+        color: #374151;
+        border: 1px solid var(--line);
+        background: #f3f6fa;
+        padding: 7px 10px;
+        border-radius: 999px;
+      }
+
+      .grid {
+        margin-top: 14px;
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        background: linear-gradient(180deg, var(--card) 0%, var(--card-2) 100%);
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        color: #111827;
+      }
+
+      .kv {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 8px;
+        font-size: 14px;
+      }
+
+      .kv div:nth-child(odd) {
+        color: var(--muted);
+      }
+
+      .cta {
+        margin-top: 10px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: 1px solid #24476d;
+        background: var(--primary);
+        color: #ffffff;
+        font-weight: 600;
+      }
+
+      .cta-secondary {
+        margin-top: 8px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: 1px solid #b8c5d6;
+        background: #ffffff;
+        color: #1f4b7a;
+        font-weight: 600;
+      }
+
+      .policy {
+        margin-top: 14px;
+      }
+
+      .policy h2 {
+        margin: 0;
+        font-size: 24px;
+      }
+
+      .lead {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.55;
+      }
+
+      .section {
+        margin-top: 12px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: #ffffff;
+        padding: 14px;
+      }
+
+      .section h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+
+      .section p,
+      .section ul {
+        margin: 0;
+        color: #374151;
+        line-height: 1.6;
+        font-size: 14px;
+      }
+
+      .section ul {
+        padding-left: 18px;
+      }
+
+      .badge {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 12px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        border: 1px solid #9fbad4;
+        color: #1f4b7a;
+        background: var(--primary-soft);
+      }
+
+      .footer {
+        margin-top: 16px;
+        color: #6b7280;
+        font-size: 12px;
+      }
+
+      @media (max-width: 760px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .kv {
+          grid-template-columns: 1fr;
+          gap: 2px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <img
+          class="logo-icon"
+          src="./viona_player_icon.png"
+            alt="Chopin Player icon"
+          onerror="this.style.display='none';"
+        />
+        <div>
+          <img
+            class="logo-text"
+            src="./viona_player_text_logo.png"
+            alt="Chopin Player"
+            onerror="this.style.display='none';document.getElementById('fallback-title').style.display='block';"
+          />
+          <div id="fallback-title" class="fallback-title" style="display: none">Chopin Player</div>
+          <div class="chips">
+            <span class="chip">Gizlilik Politikasi</span>
+            <span class="chip">Terms / DMCA uygulama icinde erisilebilir</span>
+            <span class="chip">Son guncelleme: 11 Mart 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Uygulama Bilgileri</h2>
+          <div class="kv">
+            <div>Uygulama</div><div>Chopin Player</div>
+            <div>Platform</div><div>Android (Flutter)</div>
+            <div>Kapsam</div><div>Medya oynatma (yerel video/ses dahil), playlist yonetimi, EPG ve metadata entegrasyonlari</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Iletisim</h2>
+          <div class="kv">
+            <div>Destek E-posta</div>
+            <div><a href="mailto:heramediaapps@gmail.com">heramediaapps@gmail.com</a></div>
+            <div>Gizlilik Sorulari</div>
+            <div>
+              <a href="mailto:heramediaapps@gmail.com?subject=Chopin%20Player%20Privacy">heramediaapps@gmail.com</a>
+            </div>
+          </div>
+          <a class="cta" href="mailto:heramediaapps@gmail.com?subject=Chopin%20Player%20Support">Destek Talebi Olustur</a>
+        </article>
+      </section>
+
+      <section class="card policy">
+        <h2>Gizlilik Politikasi</h2>
+        <p class="lead">
+          Bu sayfa, Chopin Player uygulamasinin hangi verileri isledigini, verilerin nerede tutuldugunu,
+          hangi ucuncu taraf servislerle ne amacla iletisim kuruldugunu ve kullanicinin veri uzerindeki
+          kontrol haklarini aciklar.
+        </p>
+
+        <div class="section">
+          <h3>1. Kapsam ve Veri Sorumlusu</h3>
+          <p>
+            Chopin Player, kullanici tarafindan eklenen oynatma listeleri ve yerel video/ses dosyalarini
+            oynatmak icin arac saglar. Uygulama kendi basina icerik, kanal veya yayin saglamaz. Bu politika,
+            uygulama icinde islenen verilerin kapsamini ve kullanicinin haklarini aciklar.
+          </p>
+        </div>
+        <div class="section">
+          <h3>2. Toplanan Veriler</h3>
+          <p>
+            Uygulama; profil bilgileri, sunucu adresleri, kullanici adi/sifre, uygulama ayarlari,
+            oynatici tercihleri, favoriler, izleme gecmisi/ilerlemesi, EPG ve metadata onbellegi gibi
+            verileri cihaziniza yerel olarak kaydedebilir. Cihaziniza ait teknik bilgiler (or. surum,
+            cihaz tipi, temel hata kayitlari) hizmet kalitesi ve guvenlik icin sinirli olarak islenebilir.
+          </p>
+        </div>
+        <div class="section">
+          <h3>3. Veri Isleme Amaclari</h3>
+          <p>
+            Veriler; hizmeti sunmak, oturum/profil yonetimi yapmak, kullanici deneyimini kisilestirmek,
+            teknik sorunlari tespit etmek, guvenlik kontrollerini saglamak ve destek taleplerini yanitlamak
+            amaclariyla islenir.
+          </p>
+        </div>
+        <div class="section">
+          <h3>4. Ucuncu Taraflar ve Veri Paylasimi</h3>
+          <p>
+            Uygulama islevleri kapsaminda gerekli oldugunda altyapi, metadata veya satin alma dogrulama
+            hizmetleri gibi ucuncu taraf servislerle sinirli veri iletisimi olabilir. Kisisel veriler
+            reklam amacli satilmaz.
+          </p>
+        </div>
+        <div class="section">
+          <h3>5. Veri Saklama ve Silme</h3>
+          <p>
+            Verilerin buyuk bolumu siz silene kadar cihazinizda tutulur. Profil, gecmis ve benzeri yerel
+            veriler uygulama icinden veya cihaz ayarlarindan silinebilir. Yasal zorunluluk gerektirmedikce
+            gereksiz veri tutulmaz.
+          </p>
+        </div>
+        <div class="section">
+          <h3>6. Kullanici Haklari</h3>
+          <p>
+            Uygulanabilir mevzuata gore verilerinize erisim, duzeltme, silme ve isleme itiraz etme haklarina
+            sahip olabilirsiniz. Bu talepler icin iletisim adresi uzerinden bize ulasabilirsiniz.
+          </p>
+        </div>
+        <div class="section">
+          <h3>7. Cerezler ve Takip Teknolojileri</h3>
+          <p>
+            Web sayfalari (or. destek/gizlilik sayfalari) uzerinde temel islevsellik ve performans analizi
+            icin cerez benzeri teknolojiler kullanilabilir. Uygulama icinde uygulamalar arasi reklam takibi
+            yapilmaz.
+          </p>
+        </div>
+        <div class="section">
+          <h3>8. Politika Guncellemeleri ve Iletisim</h3>
+          <p>
+            Bu politika gerektiginde guncellenebilir ve guncel surum bu sayfada yayimlanir. Gizlilik ve veri
+            isleme sorulariniz icin:
+            <a href="mailto:heramediaapps@gmail.com">heramediaapps@gmail.com</a>
+          </p>
+        </div>
+      </section>
+
+      <p class="footer">
+        Not: Kullanim Kosullari ve DMCA bildirimi uygulama icinde de erisilebilir.
+        Oynattiginiz playlist ve yerel medya dosyalarinin yasal haklari kullanici sorumlulugundadir.
+      </p>
+    </main>
+  </body>
+</html>
